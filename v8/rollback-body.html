@@ -1,0 +1,29 @@
+<script defer src="https://wiki.adatelier.sk/user/documents/upload/scripty/Podpis_uni_G.js"></script>
+<script>
+var product_salecode_config={sk:{copy_text:"Kód skopírovaný",text_start:"Vaša cena",text_end:"s&nbsp;kódom",tooltip:""}};
+(function(){
+  var base="https://cdn.jsdelivr.net/gh/Adatelier/jezkobezko@d1915aad75cdeaf195e938ae3835194f7fee287d/v2/";
+  function load(src,fallback){
+    var s=document.createElement("script");
+    s.async=false;
+    s.src=src;
+    if(fallback)s.onerror=function(){load(base+fallback)};
+    document.head.appendChild(s);
+  }
+  var body=document.body;
+  if(body.matches(".type-product,.type-detail")){
+    load("https://cdn.jsdelivr.net/gh/Adatelier/jezkobezko@9e1faf9755ae98c07a050733f461f26c02796ab4/v6/jb-product.js","jb-product.js");
+    load("https://www.jezkobezko.sk/user/documents/upload/CSSJS/jb-tabulka-v14.js?v=1","jb-fallback.js");
+  }
+  if(body.matches(".in-index,.type-index")){
+    var home="https://cdn.jsdelivr.net/gh/Adatelier/jezkobezko@a3e66ac7dfd653380f29a5a0faaee06e3b46e01c/v7/";
+    var css=document.createElement("link");
+    css.rel="stylesheet";
+    css.href=home+"jb-home.css";
+    document.head.appendChild(css);
+    load(home+"jb-home.js");
+  }
+  if(location.pathname==="/kamenna-predajna/")load(base+"jb-store.js");
+})();
+</script>
+<script defer src="https://cdn.jsdelivr.net/gh/Adatelier/jezkobezko@9e1faf9755ae98c07a050733f461f26c02796ab4/v6/jb-core.js"></script>
