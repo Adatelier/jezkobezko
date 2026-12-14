@@ -1,0 +1,15 @@
+.jezkobezko-home-separator{width:100vw;max-width:none;position:relative;left:50%;transform:translateX(-50%)}
+.jezkobezko-home-separator>img{width:100%;display:block}
+.BrandOfTheWeekLink{margin-bottom:40px}
+.welcome-wrapper.container-narrow{display:none}
+.WhyBarefootHomepageContainer{margin:25px 0}
+.WhyBarefootHomepageContainer>h2{color:#99825f;font-weight:400;font-size:40px;text-align:center;margin-top:70px}
+.WhyBarefootHomepage{display:flex;gap:25px;flex-wrap:wrap}
+.WhyBarefootitem{width:calc(25% - 20px);padding:0}
+.WhyBarefootitem>img{aspect-ratio:1/1}
+.WhyBarefootitem h4{color:#fff;height:35px;margin-top:-35px;text-indent:10px}
+.WhyBarefootitem h4 img{max-width:20px}
+.WhyBarefootitem p{padding-left:10px}
+@media(min-width:768px){.WhyBarefootHomepageContainer{margin-left:-20px;margin-right:-20px}}
+@media(min-width:768px) and (max-width:1200px){.WhyBarefootitem{width:calc(50% - 13px)}}
+@media(max-width:768px){.WhyBarefootitem{width:100%}}
